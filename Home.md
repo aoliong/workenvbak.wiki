@@ -15,3 +15,13 @@
 
 > 查看主板信息及服务信息等详细信息命令:
 * $ sudo dmidecode |grep -A16 "System Information$"
+
+1. 安装i8kutils
+    $ sudo apt-get install i8kutils
+
+2. 修改两个文件：/etc/default/i8kbuttons和/etc/default/i8kmon，设置 ENABLED=1
+    ENABLED=1
+
+3. 启动i8k
+    $ sudo i8kmon start
+4. 
